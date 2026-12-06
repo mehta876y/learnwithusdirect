@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f5f7fb">
-  <meta name="description" content="Explore stock market concepts, educational notes, and risk-aware learning with Mehta is Back.">
-  <title>Mehta is Back | Learning Community</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Join Mehta is Back for market learning and educational discussions.">
+  <meta name="theme-color" content="#f5f8ff">
+  <title>Mehta is Back | Join Telegram</title>
 
   <!-- Meta Pixel Code -->
   <script>
@@ -27,171 +27,82 @@
 
     body {
       margin: 0;
-      padding: 24px 16px;
-      background: #f5f7fb;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 22px;
+      font-family: Arial, Helvetica, sans-serif;
       color: #172033;
-      font: 16px/1.6 Arial, sans-serif;
+      background: linear-gradient(145deg, #f3f7ff, #fff 60%);
     }
 
-    .page {
-      width: 100%;
-      max-width: 760px;
-      margin: 0 auto;
-    }
-
-    .hero {
-      padding: 24px 12px;
+    .card {
+      width: min(100%, 440px);
+      padding: 34px 25px;
       text-align: center;
+      background: #fff;
+      border: 1px solid #e8edf5;
+      border-radius: 24px;
+      box-shadow: 0 18px 55px rgba(27, 52, 94, .10);
     }
 
-    .community {
-      display: inline-block;
-      padding: 8px 15px;
-      border-radius: 30px;
-      background: #e7f6ed;
-      color: #24744a;
-      font-weight: bold;
-    }
-
-    .profile {
-      display: block;
-      width: 112px;
-      height: 112px;
-      margin: 24px auto 18px;
-      border: 6px solid white;
+    .avatar {
+      width: 96px;
+      height: 96px;
+      margin-bottom: 16px;
       border-radius: 50%;
       object-fit: cover;
-      object-position: center;
-      box-shadow: 0 8px 24px #22407025;
+      border: 4px solid #edf3ff;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 6px 12px;
+      color: #2456c6;
+      background: #edf3ff;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
     }
 
     h1 {
       margin: 0;
-      font-size: clamp(32px, 7vw, 52px);
-      line-height: 1.15;
+      font-size: clamp(32px, 8vw, 42px);
+      letter-spacing: -1px;
     }
 
-    .intro {
-      max-width: 520px;
-      margin: 12px auto 22px;
-      color: #647087;
+    p {
+      margin: 12px 0 22px;
+      color: #5d687b;
+      font-size: 16px;
+      line-height: 1.6;
     }
 
     .button {
-      display: block;
-      width: 100%;
-      max-width: 560px;
-      margin: 0 auto;
-      padding: 16px 20px;
-      border-radius: 15px;
-      background: #2874e8;
-      color: white;
-      font-size: 18px;
-      font-weight: bold;
-      text-align: center;
+      display: flex;
+      min-height: 56px;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 20px;
+      color: #fff;
+      background: #2481e8;
+      border-radius: 14px;
       text-decoration: none;
+      font-size: 17px;
+      font-weight: 700;
+      transition: background .2s, transform .2s;
     }
 
     .button:hover {
-      background: #175bc8;
-    }
-
-    .button-url {
-      display: block;
-      margin: 10px auto 0;
-      color: #647087;
-      font-size: 14px;
-      text-align: center;
-      overflow-wrap: anywhere;
-    }
-
-    .section {
-      margin-top: 20px;
-      padding: 26px;
-      border: 1px solid #e8edf5;
-      border-radius: 20px;
-      background: white;
-      box-shadow: 0 12px 35px #22407012;
-    }
-
-    .section h2 {
-      margin-top: 0;
-    }
-
-    .section-intro {
-      color: #647087;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      margin-top: 20px;
-    }
-
-    .card {
-      padding: 16px;
-      border: 1px solid #e8edf5;
-      border-radius: 15px;
-      background: #fbfcfe;
-    }
-
-    .card h3 {
-      margin: 0 0 6px;
-    }
-
-    .card p {
-      margin: 0;
-      color: #647087;
-    }
-
-    .note {
-      margin-top: 18px;
-      padding: 15px;
-      border-radius: 12px;
-      background: #f1f6ff;
-      color: #435875;
+      background: #176dcc;
+      transform: translateY(-1px);
     }
 
     .disclaimer {
-      margin-top: 20px;
-      padding: 20px;
-      border: 1px solid #f0dfb6;
-      border-radius: 16px;
-      background: #fff9eb;
-      color: #6b5b3e;
-      font-size: 14px;
-    }
-
-    .disclaimer h2 {
-      margin: 0 0 8px;
-      font-size: 17px;
-    }
-
-    .disclaimer p {
-      margin: 0;
-    }
-
-    footer {
-      padding-top: 22px;
-      color: #7a8495;
-      font-size: 13px;
-      text-align: center;
-    }
-
-    @media (max-width: 560px) {
-      .cards {
-        grid-template-columns: 1fr;
-      }
-
-      .section {
-        padding: 20px;
-      }
-
-      .profile {
-        width: 100px;
-        height: 100px;
-      }
+      margin: 18px 0 0;
+      font-size: 12px;
+      line-height: 1.5;
     }
   </style>
 </head>
@@ -203,84 +114,23 @@
       alt="">
   </noscript>
 
-  <main class="page">
-    <header class="hero">
-      <div class="community">Educational community</div>
+  <main class="card">
+    <img class="avatar" src="profile.jpg" alt="Mehta is Back profile photo">
+    <div class="tag">Market learning community</div>
+    <h1>Mehta is Back</h1>
+    <p>Explore market concepts and educational notes. Join the Telegram channel to learn and follow along.</p>
 
-      <img
-        class="profile"
-        src="profile.jpg"
-        alt="Mehta is Back profile photo"
-      >
+    <a class="button"
+       href="https://telegram.me/+z3zu15aqixliMjQ1"
+       target="_blank"
+       rel="noopener noreferrer">
+      Join Telegram
+    </a>
 
-      <h1>Mehta is Back</h1>
-
-      <p class="intro">
-        A calm space to learn market concepts, follow educational notes,
-        and build a more thoughtful approach to the markets.
-      </p>
-
-      <a
-        class="button"
-        href="https://t.me/+z3zu15aqixliMjQ1"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Join Telegram →
-      </a>
-
-      <a
-        class="button-url"
-        href="https://t.me/+z3zu15aqixliMjQ1"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-
-    </header>
-
-    <section class="section">
-      <h2>Learn at your own pace</h2>
-
-      <p class="section-intro">
-        Explore educational material designed to make market topics easier to understand.
-      </p>
-
-      <div class="cards">
-        <article class="card">
-          <h3>Market concepts</h3>
-          <p>Plain-language notes on charts, trends, and common terminology.</p>
-        </article>
-
-        <article class="card">
-          <h3>Risk awareness</h3>
-          <p>Educational reminders about uncertainty, planning, and risk.</p>
-        </article>
-
-        <article class="card">
-          <h3>Learning notes</h3>
-          <p>Ideas and explainers to support your own independent study.</p>
-        </article>
-      </div>
-
-      <div class="note">
-        <strong>For learning and discussion.</strong>
-        Use the material as a starting point for your own research and judgment.
-      </div>
-    </section>
-
-    <aside class="disclaimer">
-      <h2>Risk disclaimer</h2>
-      <p>
-        Content is for educational and informational purposes only. It is not
-        investment advice or a recommendation to buy or sell any financial
-        instrument. Markets involve risk, including the possible loss of capital.
-        Make independent decisions and consult a qualified professional where appropriate.
-      </p>
-    </aside>
-
-    <footer>
-      Mehta is Back · Educational content for independent learning
-    </footer>
+    <p class="disclaimer">
+      Educational content only, not investment advice. Markets involve risk,
+      including possible loss of capital.
+    </p>
   </main>
 </body>
 </html>
